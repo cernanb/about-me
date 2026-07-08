@@ -1,1 +1,3 @@
-// Finish me
+Name: Cernan
+Favorite dessert: Cheesecake
+Favorite color: Orange
